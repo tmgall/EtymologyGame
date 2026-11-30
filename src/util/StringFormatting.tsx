@@ -11,13 +11,14 @@ export const formatRootDefinition = (root: RootsData) => {
 }
 
 // hintsUsed is [root hint, meaning hint, answer revealed]; the share text and results screen use the same emojis.
+// 🌳 = revealed a root, 📖 = revealed the actual meaning.
 const hintEmojis = (hintsUsed: boolean[]) => {
     const emojis = [];
     if (hintsUsed[0]) {
-        emojis.push("\u{1F30D}")
+        emojis.push("\u{1F333}")
     }
     if (hintsUsed[1]) {
-        emojis.push("\u{1F914}")
+        emojis.push("\u{1F4D6}")
     }
     return emojis;
 }
