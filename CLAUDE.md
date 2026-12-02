@@ -33,3 +33,5 @@ Lexicon — an etymology-based daily word guessing game. Players guess words fro
 ## Adding a New Puzzle
 
 Add an entry to `WORD_LIST` in `src/assets/WordList.tsx`. Puzzles are served in array order, one per day from launch date.
+
+- **Diminutives:** the "reveal one root" hint shows `roots[0]`, so it must not just be the answer. When the answer is a diminutive (e.g. "broccoli", "little sprouts"), use the base word as the root and keep the "little" in the clue: `{ english: "shoot, sprout", languageName: "Italian", languageWord: "brocco" }`, not `languageWord: "broccoli"`.

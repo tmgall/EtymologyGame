@@ -3126,7 +3126,7 @@ export const WORD_LIST: WordData[] = [
     {
         clue: "little sprouts",
         answer: "broccoli",
-        roots: [{ english: "little sprouts", languageName: "Italian", languageWord: "broccoli" }],
+        roots: [{ english: "shoot, sprout", languageName: "Italian", languageWord: "brocco" }],
         definition: "a green vegetable with a tree-like head",
         explanation: "The word \"broccoli\" is Italian for \"little sprouts\", the plural of \"broccolo\", a diminutive of \"brocco\" (shoot or sprout). The vegetable is a cultivated form of wild cabbage, developed in Italy, and each tree-like head is a cluster of flower buds. English speakers took up the vegetable and its Italian name in the early 1700s.",
         partOfSpeech: "noun",
