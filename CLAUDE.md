@@ -34,4 +34,7 @@ Lexicon — an etymology-based daily word guessing game. Players guess words fro
 
 Add an entry to `WORD_LIST` in `src/assets/WordList.tsx`. Puzzles are served in array order, one per day from launch date.
 
-- **Diminutives:** the "reveal one root" hint shows `roots[0]`, so it must not just be the answer. When the answer is a diminutive (e.g. "broccoli", "little sprouts"), use the base word as the root and keep the "little" in the clue: `{ english: "shoot, sprout", languageName: "Italian", languageWord: "brocco" }`, not `languageWord: "broccoli"`.
+- **Root hints are hints, not giveaways:** the "reveal one root" hint shows `roots[0]`, so it should nudge the player toward the answer without showing it. If the source word is the answer itself or nearly so, use the word underneath it instead:
+  - Diminutive: use the base word and keep the "little" in the clue. Broccoli ("little sprouts") → `brocco`, "shoot, sprout".
+  - Borrowed form or phrase: use the verb behind it. Croissant → `croître`, "to grow"; ignoramus → `ignorare`, "to not know".
+  - Otherwise, an older root. Carol → Greek `khoros`, "dance, chorus" (say in the explanation if the link is uncertain).
