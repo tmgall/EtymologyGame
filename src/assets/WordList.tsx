@@ -3126,7 +3126,7 @@ export const WORD_LIST: WordData[] = [
     {
         clue: "little sprouts",
         answer: "broccoli",
-        roots: [{ english: "little sprouts", languageName: "Italian", languageWord: "broccoli" }],
+        roots: [{ english: "shoot, sprout", languageName: "Italian", languageWord: "brocco" }],
         definition: "a green vegetable with a tree-like head",
         explanation: "The word \"broccoli\" is Italian for \"little sprouts\", the plural of \"broccolo\", a diminutive of \"brocco\" (shoot or sprout). The vegetable is a cultivated form of wild cabbage, developed in Italy, and each tree-like head is a cluster of flower buds. English speakers took up the vegetable and its Italian name in the early 1700s.",
         partOfSpeech: "noun",
@@ -3150,9 +3150,9 @@ export const WORD_LIST: WordData[] = [
     {
         clue: "we do not know",
         answer: "ignoramus",
-        roots: [{ english: "we do not know", languageName: "Latin", languageWord: "ignoramus" }],
+        roots: [{ english: "to not know", languageName: "Latin", languageWord: "ignorare" }],
         definition: "an ignorant person",
-        explanation: "The word \"ignoramus\" is Latin for \"we do not know\", from \"ignorare\". English grand juries once wrote it on charges they rejected for lack of evidence. In 1615, George Ruggle wrote a play satirizing lawyers called \"Ignoramus\", whose title character was a pompous, ignorant attorney. The play was a hit, and his name became the word for any know-nothing.",
+        explanation: "The word \"ignoramus\" is Latin for \"we do not know\", from \"ignorare\", meaning \"to not know\". English grand juries once wrote it on charges they rejected for lack of evidence. In 1615, George Ruggle wrote a play satirizing lawyers called \"Ignoramus\", whose title character was a pompous, ignorant attorney. The play was a hit, and his name became the word for any know-nothing.",
         partOfSpeech: "noun",
     },
     {
@@ -3175,7 +3175,7 @@ export const WORD_LIST: WordData[] = [
     {
         clue: "growing (moon)",
         answer: "croissant",
-        roots: [{ english: "growing, crescent", languageName: "French", languageWord: "croissant" }],
+        roots: [{ english: "to grow", languageName: "French", languageWord: "croître" }],
         definition: "a flaky, crescent-shaped pastry",
         explanation: "The word \"croissant\" is French for \"crescent\", literally \"growing\", from the verb \"croître\" (to grow), from the Latin \"crescere\". A crescent moon is a growing moon, and the pastry is named for its curved shape. The same Latin root gives English \"crescent\", \"increase\", and the musical \"crescendo\", a growing sound.",
         partOfSpeech: "noun",
@@ -3199,9 +3199,9 @@ export const WORD_LIST: WordData[] = [
     {
         clue: "round dance",
         answer: "carol",
-        roots: [{ english: "round dance", languageName: "Old French", languageWord: "carole" }],
+        roots: [{ english: "dance, chorus", languageName: "Greek", languageWord: "khoros" }],
         definition: "a joyful song, especially at Christmas",
-        explanation: "The word \"carol\" comes from the Old French \"carole\", a dance in which people joined hands in a ring and sang as they moved. Medieval carols were songs for dancing, on all kinds of festive subjects. Over time the dancing faded, the singing stayed, and the word became tied to the songs of the Christmas season.",
+        explanation: "The word \"carol\" comes from the Old French \"carole\", a dance in which people joined hands in a ring and sang as they moved. Its earlier history is uncertain, but it probably traces back through Latin to the Greek \"khoros\", meaning \"dance\" or \"chorus\" — the same root behind \"chorus\" and \"choreography\". Medieval carols were songs for dancing, on all kinds of festive subjects. Over time the dancing faded, the singing stayed, and the word became tied to the songs of the Christmas season.",
         partOfSpeech: "noun",
     },
     {
